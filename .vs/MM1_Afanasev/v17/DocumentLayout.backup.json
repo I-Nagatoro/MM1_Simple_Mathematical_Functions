@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sokol\\Desktop\\MM1_Afanasev\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5BCB1623-73EF-4765-BEB4-F0646E5BCA91}|MM1_Afanasev\\MM1_Afanasev.csproj|c:\\users\\sokol\\desktop\\mm1_afanasev\\mm1_afanasev\\check.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BCB1623-73EF-4765-BEB4-F0646E5BCA91}|MM1_Afanasev\\MM1_Afanasev.csproj|solutionrelative:mm1_afanasev\\check.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BCB1623-73EF-4765-BEB4-F0646E5BCA91}|MM1_Afanasev\\MM1_Afanasev.csproj|c:\\users\\sokol\\desktop\\mm1_afanasev\\mm1_afanasev\\factorial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BCB1623-73EF-4765-BEB4-F0646E5BCA91}|MM1_Afanasev\\MM1_Afanasev.csproj|solutionrelative:mm1_afanasev\\factorial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Factorial.cs",
+              "DocumentMoniker": "C:\\Users\\sokol\\Desktop\\MM1_Afanasev\\MM1_Afanasev\\Factorial.cs",
+              "RelativeDocumentMoniker": "MM1_Afanasev\\Factorial.cs",
+              "ToolTip": "C:\\Users\\sokol\\Desktop\\MM1_Afanasev\\MM1_Afanasev\\Factorial.cs",
+              "RelativeToolTip": "MM1_Afanasev\\Factorial.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA3wBQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T16:33:05.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Check.cs",
+              "DocumentMoniker": "C:\\Users\\sokol\\Desktop\\MM1_Afanasev\\MM1_Afanasev\\Check.cs",
+              "RelativeDocumentMoniker": "MM1_Afanasev\\Check.cs",
+              "ToolTip": "C:\\Users\\sokol\\Desktop\\MM1_Afanasev\\MM1_Afanasev\\Check.cs",
+              "RelativeToolTip": "MM1_Afanasev\\Check.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAACOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T16:30:26.211Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

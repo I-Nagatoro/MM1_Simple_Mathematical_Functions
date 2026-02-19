@@ -1,0 +1,14 @@
+C:\Users\sokol\Desktop\MM1_Afanasev\MM1_Afanasev\bin\Debug\net8.0\MM1_Afanasev.exe
+C:\Users\sokol\Desktop\MM1_Afanasev\MM1_Afanasev\bin\Debug\net8.0\MM1_Afanasev.deps.json
+C:\Users\sokol\Desktop\MM1_Afanasev\MM1_Afanasev\bin\Debug\net8.0\MM1_Afanasev.runtimeconfig.json
+C:\Users\sokol\Desktop\MM1_Afanasev\MM1_Afanasev\bin\Debug\net8.0\MM1_Afanasev.dll
+C:\Users\sokol\Desktop\MM1_Afanasev\MM1_Afanasev\bin\Debug\net8.0\MM1_Afanasev.pdb
+C:\Users\sokol\Desktop\MM1_Afanasev\MM1_Afanasev\obj\Debug\net8.0\MM1_Afanasev.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sokol\Desktop\MM1_Afanasev\MM1_Afanasev\obj\Debug\net8.0\MM1_Afanasev.AssemblyInfoInputs.cache
+C:\Users\sokol\Desktop\MM1_Afanasev\MM1_Afanasev\obj\Debug\net8.0\MM1_Afanasev.AssemblyInfo.cs
+C:\Users\sokol\Desktop\MM1_Afanasev\MM1_Afanasev\obj\Debug\net8.0\MM1_Afanasev.csproj.CoreCompileInputs.cache
+C:\Users\sokol\Desktop\MM1_Afanasev\MM1_Afanasev\obj\Debug\net8.0\MM1_Afanasev.dll
+C:\Users\sokol\Desktop\MM1_Afanasev\MM1_Afanasev\obj\Debug\net8.0\refint\MM1_Afanasev.dll
+C:\Users\sokol\Desktop\MM1_Afanasev\MM1_Afanasev\obj\Debug\net8.0\MM1_Afanasev.pdb
+C:\Users\sokol\Desktop\MM1_Afanasev\MM1_Afanasev\obj\Debug\net8.0\MM1_Afanasev.genruntimeconfig.cache
+C:\Users\sokol\Desktop\MM1_Afanasev\MM1_Afanasev\obj\Debug\net8.0\ref\MM1_Afanasev.dll
